@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="weatherCanvas"></canvas>
+
+  <div class="search-bar">
+    <input id="cityInput" type="text" placeholder="Enter a city (e.g. Tokyo)" />
+    <button id="searchBtn">Get Weather</button>
+    <button id="locateBtn" title="Use my current location">Use My Location</button>
+  </div>
+
+  <div id="output" class="card">
+    <div class="empty-state">
+      <div class="empty-icon">🌤️</div>
+      <div class="empty-title">Check Current &amp; 7-Day Weather</div>
+      <p class="empty-subtitle">Search any city above or click <strong>Use My Location</strong> to load live conditions.</p>
+      <div class="quick-cities">
+        <button type="button" class="quick-chip" data-city="Kuala Lumpur">Kuala Lumpur</button>
+        <button type="button" class="quick-chip" data-city="Johor Bahru">Johor Bahru</button>
+        <button type="button" class="quick-chip" data-city="Singapore">Singapore</button>
+        <button type="button" class="quick-chip" data-city="Tokyo">Tokyo</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="forecast"></div>
+<footer class="app-footer">
+    Created by <strong>Joshua A/L Tevatas</strong> 
+  </footer>
+  <script src="sketch.js"></script>
+</body>
+</html>
